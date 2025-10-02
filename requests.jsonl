@@ -1,0 +1,1 @@
+{"timestamp": "2025-10-02T11:00:48.700397", "request": {"idea": "hello world"}, "response": {"status": "success", "message": "Idea received", "processed_idea": "HELLO WORLD"}}
