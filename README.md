@@ -17,7 +17,7 @@ A simple web app with a Streamlit frontend and FastAPI backend. Users can submit
    ```
    python -m venv venv
    ```
-   - On Windows: `venv\Scripts\activate`
+   - On Windows: venv\Scripts\activate`
    - On macOS/Linux: `source venv/bin/activate`
 
 3. Install dependencies:
